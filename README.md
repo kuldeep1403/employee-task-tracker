@@ -2,7 +2,6 @@
 
 A full-stack application for managing employees and tasks, built with Node.js, Express, MySQL, and React.
 
-![Login Screen](./docs/login.png)
 
 ## Stack
 
